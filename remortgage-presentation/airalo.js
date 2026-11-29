@@ -5,7 +5,7 @@ const slides=[
   "ask": []
  },
  {
-  "title": "Monzo customers loved seeing their mortgage in the app, but it didn't make money",
+  "title": "Monzo customers loved seeing their mortgage in the app, but it didn't earn revenue directly",
   "notes": "When I joined, Homeownership was this. You could connect your mortgage from almost any UK lender and see it in the app: your balance, how much of your home you own, and what happens if you overpay or your rate changes.\nThere were 250,000 mortgages connected. Customers loved it, but it didn't make any money.\nIn summer 2024 we launched remortgaging with a broker, Better.co.uk. It proved the model. But once people left Monzo for Better's website, we couldn't see or change what happened next.",
   "ask": [
    [
@@ -58,7 +58,7 @@ const slides=[
   "ask": [
    [
     "Why accepted recommendations and not revenue?",
-    "Revenue arrives when the mortgage completes, months later. Accepting a recommendation is the earliest point where a customer commits, so we could learn in weeks. The risk is optimising the proxy, which is why the chart also follows submissions to the lender."
+    "Revenue arrives when the mortgage completes, months later. Accepting a recommendation is the earliest point where a customer commits, so we could learn in weeks. The risk is optimising the proxy, which is why we also tracked submissions to the lender."
    ],
    [
     "Was Habito converting worse than Better?",
@@ -74,12 +74,12 @@ const slides=[
    ],
    [
     "Did you reach the goal for accepted recommendations?",
-    "They went up: first after the push on day zero, and then a little with the view-only recommendation. I don't have the final figure against the goal, so I won't quote one."
+    "No. They went up after the push on day zero, and a little with the view-only recommendation, but we didn't reach 1,000 a month."
    ]
   ]
  },
  {
-  "title": "A push the moment the recommendation is ready",
+  "title": "A push when the recommendation is ready",
   "notes": "Then the moment people decide. Until we had the recommendation in the app, we sent people to Habito to see it. When it was ready, the only reminder was an email from Habito. So I designed a push from Monzo, on day zero, the moment it's ready, when people care the most, and again on day three. Outside the app, it couldn't mention a rate or a lender, to stay compliant.\nWe had two options for where the push should take you. Option A was a new screen that set expectations: your recommendation is ready, Habito is regulated, and it's free. Option B took you to the progress tracker, and from there to Habito.\nWe went with B, in May 2026. People found it hard to come back to the tracker, this gave them a reason to, and it was a screen we already had, so we could test fast. Accepted recommendations went up in our early read, but I don't have the exact uplift, so I'd treat it as a positive early signal, not proof that the push alone caused it.",
   "ask": [
    [
@@ -125,10 +125,6 @@ const slides=[
    [
     "Is the application live?",
     "Yes. The first version, a simple form, went live at the end of September 2026, as a 50/50 test against the existing Habito journey. I designed it. The early read was encouraging, but the sample was small, so we needed more data before drawing a conclusion."
-   ],
-   [
-    "Forty percent more than what?",
-    "I wouldn't put a number on it yet. We compared the form in Monzo with the existing journey on Habito's website, but the sample was small, and I'd want to check that both numbers use the same starting point before calling it a lift."
    ]
   ]
  },
