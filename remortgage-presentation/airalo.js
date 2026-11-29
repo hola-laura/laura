@@ -128,7 +128,7 @@ const slides=[
   "ask": [
    [
     "Is the application live?",
-    "Yes. The first version, a simple form, went live at the end of September 2026, as a 50/50 test against the existing Habito journey. I designed it. The early read was encouraging, but the sample was small, so we needed more data before drawing a conclusion."
+    "Yes. The first version went live at the end of September 2026, as a 50/50 test against the existing Habito journey. It's the same form, inside Monzo; pre-fill from Monzo comes in the next version. I designed both. The early read was encouraging, but the sample was small, so we needed more data before drawing a conclusion."
    ]
   ]
  },
