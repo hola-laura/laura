@@ -1,4 +1,115 @@
-const slides=[{"title": "Remortgaging at Monzo, 2025–26", "notes": "", "ask": []}, {"title": "Monzo customers loved seeing their mortgage in the app, but it didn't earn revenue directly", "notes": "", "ask": []}, {"title": "Customers asked us for four things", "notes": "", "ask": []}, {"title": "The whole remortgage, without leaving Monzo", "notes": "", "ask": []}, {"title": "Reach people before they're ready to remortgage", "notes": "", "ask": []}, {"title": "Referrals beat the plan, the later stages didn’t", "notes": "", "ask": []}, {"title": "A push when the recommendation is ready", "notes": "", "ask": []}, {"title": "The recommendation, inside Monzo", "notes": "", "ask": []}, {"title": "Move the application into Monzo, pre-filled", "notes": "", "ask": []}, {"title": "What changed, and what’s still to do", "notes": "", "ask": []}, {"title": "What I learned", "notes": "", "ask": []}, {"title": "What I’d bring to Airalo", "notes": "", "ask": []}, {"title": "Thank you. Where would you like to go deeper?", "notes": "", "ask": []}];
+const slides=[
+ {
+  "title": "Remortgaging and first-time buyers at Monzo, 2025–26",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "Monzo customers loved seeing their mortgage in the app, but it didn't earn revenue directly",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "Customers asked us for four things",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "The whole remortgage, without leaving Monzo",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "Reach people before they're ready to remortgage",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "We shipped the simplest tracker first",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "Referrals beat the plan, the later stages didn’t",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "A push when the recommendation is ready",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "Recommendations in the app, built in steps",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "The recommendation, inside Monzo",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "Move the application into Monzo, pre-filled",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "The tracker shows who has to act next",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "The chat with your mortgage expert: a first step in the app",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "What changed, and what’s still to do",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "Project 2: first-time buyers",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "The vision: from saving to owning, in Monzo",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "First-time buyers became the priority",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "Four ways to open it. We chose readiness",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "Entry points, in steps",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "What I learned",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "What I’d bring to Airalo",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "Thank you. Where would you like to go deeper?",
+  "notes": "",
+  "ask": []
+ }
+];
 let current=0;
 const sections=[...document.querySelectorAll('.slide')];
 const canvas=document.querySelector('.canvas');

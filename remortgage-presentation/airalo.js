@@ -1,174 +1,137 @@
 const slides=[
  {
-  "title": "Remortgaging at Monzo, 2025–26",
-  "notes": "Hi, I'm Laura. Thanks for having me. I'm going to walk you through remortgaging at Monzo, from the first research in 2025 to what's live today.\nMy title was Senior Product Designer. I was the only product designer on the squad, and I led the design from the initial vision through to the Habito integration.\nLet me start with the ending. We beat our referral goal by about 75 percent, but mortgages didn't grow at the same pace. Most of what you'll see is how I found out why, and what I designed to fix it.",
+  "title": "Remortgaging and first-time buyers at Monzo, 2025–26",
+  "notes": "Hello, I'm Laura. Thanks for having me.\nYou asked for two projects, taken from early conception to a launched product. I've picked my two most recent ones, both from Monzo, where I was a Senior Product Designer.\nThe first is remortgaging. It covers 2025 and 2026, and it takes about 20 minutes.\nThe second is first-time buyers, from 2026. It's shorter, about 10 minutes.\nYou've seen Flex in my portfolio, and I'm happy to go into it in the questions. I chose these two because they're my most recent work, and they show how I make decisions today.\nRemortgaging didn't hit its revenue target, and I chose it on purpose. You asked for what didn't work. This is where I had to find out why the numbers weren't moving, and change what the team worked on.\nOn both projects I was the only product designer on the squad. The team was one PM, an engineering manager, six engineers, a data scientist and a user researcher, and we worked with Ops, Compliance and a mortgage broker called Habito.\nLet's start.",
   "ask": []
  },
  {
   "title": "Monzo customers loved seeing their mortgage in the app, but it didn't earn revenue directly",
-  "notes": "When I joined, Homeownership was this. You could connect your mortgage from almost any UK lender and see it in the app: your balance, how much of your home you own, and what happens if you overpay or your rate changes.\nThere were 250,000 mortgages connected. Customers loved it, but it didn't make any money.\nIn summer 2024 we launched remortgaging with a broker, Better.co.uk. It proved the model. But once people left Monzo for Better's website, we couldn't see or change what happened next.",
-  "ask": [
-   [
-    "How does connecting a mortgage work?",
-    "Through TransUnion, the credit reference agency. You don't type any account details and it doesn't affect your credit score."
-   ]
-  ]
+  "notes": "When I joined the team, Homeownership did one thing. You could connect your mortgage, from almost any UK lender, and see it in the Monzo app: your balance, how much of your home you own, what happens if you overpay, and how a new rate would change your monthly payment.\nAbout 250,000 customers had connected their mortgage, and they loved it. But it didn't earn revenue directly.\nSo in summer 2024 we launched remortgaging with a mortgage broker, Better.co.uk. The broker finds the deal and does the paperwork, and when the mortgage completes, Monzo gets a share.\nI designed that first journey. It was a click-out: people finished on Better's website.\nIt proved there was a business. But we were a long way from our targets, and we had less control once customers left Monzo.",
+  "ask": []
  },
  {
   "title": "Customers asked us for four things",
-  "notes": "Early in 2025, growth was slowing. So from March we paused engineering for two months, and used that time to listen to customers: people who had remortgaged with us, and people who had started and given up. They told us four things.\nDon't send me out: they expected to get their new deal inside Monzo. Use what you already know about me. Let me choose how I interact. And tell me what's happening, because the waiting was the most stressful part.",
-  "ask": [
-   [
-    "What was your part in the research?",
-    "Our user researcher led the interviews: one-to-one, with people who had remortgaged with us and people who had dropped out. I worked with the researcher on the synthesis and turned the themes into the vision."
-   ]
-  ]
+  "notes": "Early in 2025, our growth was slowing. We were launching lots of experiments, but they weren't moving the numbers enough.\nSo we paused engineering on Homeownership for two months. Most of our engineers helped other teams, and we used that time to listen.\nWe interviewed two groups: people who had applied with us, and people who had started and given up. Our researcher led the interviews, and I was in them.\nCustomers asked us for four things.\nFirst: keep more of the journey in Monzo. They expected to get their new deal inside Monzo, not on another website.\nSecond: use what you already know about me, and ask me for less.\nThird: let me choose how and when to get advice. With Better, everything started with a phone call. Some people liked that, because it made them feel safer. Others wanted chat or email, or to see a deal first.\nAnd fourth: show me up-to-date progress. Our tracker could lag behind the broker's, so people didn't always know what was happening.",
+  "ask": []
  },
  {
   "title": "The whole remortgage, without leaving Monzo",
-  "notes": "I turned that into a design vision: the whole remortgage, inside Monzo. The application comes into the app, already filled in with what we know. People choose how they talk to a mortgage expert. And they always know what happens next.\nWe presented it to leadership in May 2025, after about two months of work.\nA vision is a direction for the team. We weren't promising to build everything. But it made one thing clear: to give customers what they wanted, we needed to own much more of the journey than a referral partner allowed. It became part of the argument for changing our partnership model.",
-  "ask": [
-   [
-    "So your vision made Monzo buy Habito?",
-    "No, and I wouldn't claim that. It showed what customers expected, and that we couldn't build it through a referral: we couldn't change the partner's flow or see where people dropped out. That was one input into the case for a different model. The acquisition itself was a leadership decision."
-   ],
-   [
-    "When did the vision start?",
-    "I wrote a first vision proposal in November 2024, right after our diagnosis. The pause in February 2025 gave us the time to go back to customers and take it further."
-   ]
-  ]
+  "notes": "I turned all of that into a design vision: the whole remortgage, inside Monzo.\nThe application comes into the app, with what we already know filled in.\nYou choose how to start: talk to a mortgage expert first, or see recommendations first.\nYour recommendation arrives with a note from your mortgage expert. You follow your progress in the app. And you upload your documents from your phone.\nWe presented it to leadership in May 2025, after about two months of work.\nA vision is a direction for the team. We weren't promising to build everything. But it made one thing clear: to give customers this experience, we needed to own much more of the journey than a referral partner allowed.\nThen I ran a session with the team to turn it into a plan: now, next and later.\nNot everything in it was built. Document upload, for example, never was.",
+  "ask": []
  },
  {
   "title": "Reach people before they're ready to remortgage",
-  "notes": "We couldn't build the vision overnight, and we still had revenue targets. So we worked on two tracks: reach more people now, and move the journey into Monzo, step by step.\nMost people about to remortgage hadn't connected their mortgage, so we couldn't see them. About 365,000 customers had connected one, and more than two million had one we couldn't see.\nSo I designed a way in without connecting: indicative rates for everyone. From there people could connect, and we could get their deal-end date, to reach them at the right moment.\nThe last screen is estimated deals, for connected customers: deals from real lenders, with the monthly repayment and the fees. Estimated, because they come before you apply.\nThe result: by early 2026, total referrals across all our partners were around 7,500 a month, against a target of 4,300. That's about 75 percent above plan. New mortgage connections went from about 200 to about 1,000 a day. The results supported our reach hypothesis, but a referral is only the first step. It isn't a mortgage yet.",
+  "notes": "We couldn't build the vision overnight, and we still had revenue targets. So we worked on two tracks: reach more people now, and move the journey into Monzo, step by step.\nOur hypothesis for reach was simple: we weren't growing because we couldn't reach enough people. More than two million customers had a mortgage they hadn't connected.\nI always thought that asking people to connect first was a barrier. So I designed a way in without connecting: indicative rates for everyone.\nWe filled in the filters with averages for their area, so they saw rates for a home like theirs without typing anything.\nFrom there they could connect, and we could ask for their deal end, to reach them at the right moment.\nI also designed alerts for when rates change, estimated deals for connected customers, and entry points across the app.\nThe hypotheses and the design of these experiments were mine. The team built them, and our data scientist told us what was working and what wasn't.\nBy early 2026, referrals across all our partners were around 7,500 a month, against a target of 4,300. That's about 75 percent above plan. These are team outcomes, not the effect of one design.\nBut keep this in mind for later: a referral isn't a mortgage yet. We only got paid when the mortgage completed.",
   "ask": [
    [
-    "Is the 75 percent your result?",
-    "The hypotheses and the design of each experiment were mine. Engineering built them, and the data told us what was working and what wasn't."
-   ],
-   [
     "Which experiment worked best?",
-    "Rate alerts: a notification when mortgage rates change. In our May 2025 review they were linked to about 44 percent of recent referrals. It was an internal, approximate read, not proof that the alerts caused all of them."
-   ],
-   [
-    "If engineering was paused, how did this launch?",
-    "Not everyone left. A couple of engineers stayed with us during the pause, in case anything went wrong, so we could still launch indicative rates and rate alerts."
+    "Rate alerts. In our May 2025 review they were linked to about 44 percent of recent referrals. That was an internal, approximate read, not proof that the alerts caused all of them."
    ]
   ]
+ },
+ {
+  "title": "We shipped the simplest tracker first",
+  "notes": "At the end of 2025, Monzo agreed to buy Habito, another mortgage broker. From December we sent customers to both partners.\nWith the onboarding to Habito, we launched a new progress tracker. I want to show you how it evolved, because my first idea didn't work.\nThe first version was the ideal one for me: your steps, your deals and your mortgage expert, all in one place. But when I sat down with engineering, it depended on data we couldn't get yet.\nThe second version kept only the steps, with the name of the step as the title. But that meant a new screen for every state, and a much longer build.\nSo we shipped the third one: the broker's own steps, with one card at the top that changes with each step. We could launch it on time.\nCustomers told us it was useful, but we didn't see a measurable change in how many people reached or accepted a recommendation.\nLooking back, I can see why. It depended on data from outside Monzo, and at launch the statuses arrived two days late. It didn't say who had to act next. And it ended in a link out to the broker.\nWhat I'd do differently: ask about the technical limits before proposing the first version. It cost us a week or two.\nBut I'd ship small again. It showed us early how hard the data part was, and it shaped the tracker you'll see in a few minutes.",
+  "ask": []
  },
  {
   "title": "Referrals beat the plan, the later stages didn’t",
-  "notes": "Then we started with Habito. At the end of 2025 Monzo agreed to buy Habito, another mortgage broker. From December we sent customers to both partners, and in October 2026 we stopped sending them to Better. In early 2026, this is where we were.\nThis chart only shows the Habito funnel, against its own 2026 targets. Each bar is the percentage of that stage's target, not a conversion rate. Habito referrals, the people we sent to Habito, were at 153 percent of target. Reaching a recommendation was at 72 percent. And accepted recommendations, going ahead with one lender, were at only 44 percent. The biggest gap came after the recommendation, when intent should be highest.\nWe only make money when the mortgage completes. That usually came months after the referral, and in the longest cases up to six months later. So we chose accepted recommendations as an earlier signal.\nSo the question changed. From 'how do we send more people?' to 'why don't people with a recommendation go ahead?'",
-  "ask": [
-   [
-    "Why accepted recommendations and not revenue?",
-    "Revenue arrives when the mortgage completes, months later. Accepting a recommendation is the earliest point where a customer commits, so we could learn in weeks. The risk is optimising the proxy, which is why we also tracked submissions to the lender."
-   ],
-   [
-    "Was Habito converting worse than Better?",
-    "It's not like-for-like. With Habito you can reach a recommendation without a call; Better put a call first, so different people got that far. And a mortgage takes months, so the cohorts were still maturing. But the gap was real enough to act on."
-   ],
-   [
-    "What were the real numbers?",
-    "In March 2026, of the people who got a recommendation, about 10 percent submitted an application to a lender, against a target of 23 percent. And the goal for the next half was to take accepted recommendations from about 400 to 1,000 a month. We didn't reach it."
-   ],
-   [
-    "This chart says 153 percent of target, but earlier you said 75 percent above plan?",
-    "They measure different things. The 75 percent is total referrals across all our partners, against the total target of 4,300. This chart is only Habito, against Habito's own targets."
-   ],
-   [
-    "Did you reach the goal for accepted recommendations?",
-    "No. They went up after the push on day zero, and a little with the view-only recommendation, but we didn't reach 1,000 a month."
-   ]
-  ]
+  "notes": "In early 2026, this is where we were. The chart shows the Habito funnel against its own targets. Each bar is the percentage of that stage's target, not a conversion rate.\nReferrals to Habito were at 153 percent of target.\nReaching a recommendation was at 72 percent.\nAnd accepted recommendations were at only 44 percent.\nThat's when people should be most motivated: they'd filled in the whole form and talked to a mortgage expert.\nA completed mortgage came months after the referral, so we chose accepted recommendations as an earlier signal.\nSo the question changed. It wasn't 'how do we send more people?' anymore. It was 'why don't people with a recommendation go ahead?'\nWith our PM, I co-led a workshop on that drop-off. I turned it into a map of possible causes: relevance, leaving Monzo, timing, slow follow-up and a long form.\nFor each cause I asked one question: can Monzo fix this, or is it up to Habito? What I'll show you next comes from there.",
+  "ask": []
  },
  {
   "title": "A push when the recommendation is ready",
-  "notes": "Then the moment people decide. Until we had the recommendation in the app, we sent people to Habito to see it. When it was ready, the only reminder was an email from Habito. So I designed a push from Monzo, on day zero, the moment it's ready, when people care the most, and again on day three. Outside the app, it couldn't mention a rate or a lender, to stay compliant.\nWe had two options for where the push should take you. Option A was a new screen that set expectations: your recommendation is ready, Habito is regulated, and it's free. Option B took you to the progress tracker, and from there to Habito.\nWe went with B, in May 2026. People found it hard to come back to the tracker, this gave them a reason to, and it was a screen we already had, so we could test fast. Accepted recommendations went up in our early read, but I don't have the exact uplift, so I'd treat it as a positive early signal, not proof that the push alone caused it.",
-  "ask": [
-   [
-    "Did the push on day zero work?",
-    "Accepted recommendations went up in our early read. I don't have the exact uplift, so I treat it as a positive signal, not proof that the push alone caused it."
-   ],
-   [
-    "What did you measure?",
-    "How many people opened the push on day zero against day three, how many clicked through to Habito, how many dropped before getting there, how long it took them, and in the end, accepted recommendations."
-   ],
-   [
-    "Why land on the tracker and not on the recommendation?",
-    "The tracker already existed, so we could test quickly. It was working, it just wasn't easy to find."
-   ],
-   [
-    "Was the push an A/B test?",
-    "I don't remember exactly how it was measured, so I won't claim more than what I know: after the push launched in May, more people accepted their recommendation."
-   ]
-  ]
+  "notes": "The easiest gap to fix was the follow-up. When the recommendation was ready, the only reminder was an email from Habito. Monzo didn't send anything.\nSo I designed a Monzo notification for when the recommendation is ready, and a reminder on day three.\nOutside the app, it couldn't mention a rate or a lender. That was the trade-off to stay compliant.\nThen, where should the push take you? I designed two options.\nOption A was a new screen that set expectations: your recommendation is ready, Habito is regulated, and it's free.\nOption B took you to the progress tracker, and from there to Habito.\nMy recommendation was A, because it prepared people before we sent them to Habito.\nBut B solved a second problem. People found it hard to come back to the tracker, and this gave them a reason to. And it was a screen we already had, so we could test fast.\nSo we went with B. It launched in May 2026.\nAccepted recommendations went up in our early read, but I don't have the exact uplift. So I'd treat it as a positive early signal, not proof that the push alone caused it.",
+  "ask": []
+ },
+ {
+  "title": "Recommendations in the app, built in steps",
+  "notes": "The recommendation in the app was a project of its own, and we built it in steps.\nCustomers were asking themselves one question: do I trust this recommendation enough to go ahead? From research, I turned that into six things people need. Understand it. Feel it's for them. See alternatives. See the trade-offs. See the real cost. And know what to do next.\nThe first release, in June 2026, was view-only. Monzo showed the data Habito already sent us, and accepting stayed with Habito.\nIt was a step forward, but we were still far from our goal: from about 400 to 1,000 accepted recommendations a month.\nIn parallel I explored the full version, and two things I tried didn't work.\nOne: leading with the total cost. It's the real cost of the deal, but in testing that big number scared people away. So the monthly payment went back on top.\nTwo: the mortgage expert's reasons as a voice note. It was too complex, so we parked it.\nAnd there was a disagreement. Research said people wanted to see alternatives. Habito recommends one deal, and they weren't comfortable showing several with the same weight. They'd analysed hundreds of deals for you, and the others weren't equal.\nAfter some conversations we agreed. One main recommendation on top, with a note from the mortgage expert explaining why they chose it. And I proposed a screen called 'Deals we ruled out', where customers can see the alternatives.\nWhat people want from alternatives is to see that the mortgage expert has done the research. That screen gives them that.",
+  "ask": []
  },
  {
   "title": "The recommendation, inside Monzo",
-  "notes": "So this is the new recommendation. I'll tap through it.\nFirst, you see the recommended deal and what you'd pay each month. 'Why this is your best deal' gives you the mortgage expert's reasons. 'How this deal was calculated' shows the real cost over the whole deal, and the deals we ruled out. Then you can accept, reject, or chat with your mortgage expert.\nThis version went live in November 2026. I designed these experiences while I was at Monzo. The team implemented and launched some of them after I left.\nThe live data will show if more people accept. To know if they understood it, I'd ask people to explain in their own words why that deal was chosen.",
-  "ask": [
-   [
-    "Was this built?",
-    "I designed it before I left. The team has since taken it forward, so it's too early for results. Before it, the push and the view-only version had shipped."
-   ],
-   [
-    "How will the team know it works?",
-    "Accepted recommendations is the main metric. But I'd also look at comprehension and wrong turns: do people open the reasons, do they ask the mortgage expert, do they come back."
-   ],
-   [
-    "Where does the chat button go?",
-    "To Habito's chat, inside the app. Building our own chat in Monzo was a separate project, and it was pushed back when the focus moved to first-time buyers."
-   ]
-  ]
+  "notes": "So this is the new recommendation. I'll tap through it.\nFirst, you see the recommended deal and what you'd pay each month.\n'Why this is your best deal' gives you the mortgage expert's reasons.\n'How this deal was calculated' shows the real cost over the whole deal. And one step away, you can see the deals we ruled out.\nThen you can accept, reject, or chat with your mortgage expert.\nI designed this before I left. The team has since taken it forward.\nOnce it's with customers, the data will show if more people accept. To know if they understood it, I'd ask people to explain in their own words why that deal was chosen.",
+  "ask": []
  },
  {
   "title": "Move the application into Monzo, pre-filled",
-  "notes": "Another piece I'll show you is the application form, the most fragmented part of the journey. It lived on the broker's website, and it was long: around 200 questions. With Better, in 2025, almost half of the people we sent to them never finished the form.\nI designed the application inside Monzo, with two decisions I care about. Pre-fill: you confirm what Monzo already knows, instead of typing it again. And saving your progress, because nobody has all their mortgage details ready in one go. We couldn't do that in the first version, so it comes in the next one.\nThe first version went live at the end of September 2026, as a 50/50 test against the existing journey on Habito's website. In the first read, about 40 percent of the people who started the form in Monzo finished it, compared with about 29 percent on the existing journey: roughly a 40 percent relative lift. The sample was still small, so I treated it as an early directional signal.",
+  "notes": "In parallel, we moved the application form into Monzo. It was the most fragmented part of the journey: it lived on the broker's website, with up to around 200 questions. With Better, almost half of the people we sent never finished it.\nThere are two decisions I care about. Pre-fill, so you confirm what Monzo already knows. And saving your progress, because nobody has all their mortgage details ready in one go.\nWe couldn't do either in the first version. It went live at the end of September 2026 as a 50/50 test: half of our customers got the form in Monzo, and the other half kept the journey on Habito's website.\nWe kept it simple on purpose. If we changed where the form lived, its structure and its content all at once, we wouldn't know what made the difference.\nThe early read was encouraging, but the sample was small.\nSaving your progress I designed, and the team added it after I left, with a reminder if you stop.\nThe next version, on the right, shows what we've already answered for you, and breaks the form into sections. It still needs testing. In an earlier test, a 'make sure you're ready' screen led to fewer completed forms, so we can't assume that more information up front helps.\nWhat I'd do differently: we took too long to decide what to do with the form. I could have mapped every question in a spreadsheet before the API was built.",
+  "ask": []
+ },
+ {
+  "title": "The tracker shows who has to act next",
+  "notes": "This is the new progress tracker. It fixes what the first one got wrong.\nA remortgage has around ten stages, and the next step can be yours, the mortgage expert's or the lender's. I worked with Habito to understand the steps they track, and to make them clear for our customers.\nIt's one card that changes during the journey. It's orange when it's your turn, and green when someone else is working on it.\nIf you're remortgaging, the tracker is now your first entry point in Homeownership. And every time you move to a new step, you get a notification.\nIn one of our crits, a designer from the pensions team said they were exploring a tracker too. So we shaped a shared pattern that works for both products.\nI designed this version before I left, and the team has started testing it with customers. It's too soon to have results.",
+  "ask": []
+ },
+ {
+  "title": "The chat with your mortgage expert: a first step in the app",
+  "notes": "The vision said people should choose how they talk to a mortgage expert. In reality, Habito's mortgage experts worked by chat, in a separate tool, outside Monzo.\nThe full design, on the right, is the chat inside Monzo's own chat. But that meant waiting about nine months.\nThe faster option was to bring Intercom, the chat tool Habito used, into our app as a window.\nSo, as a step in between, I designed Habito's chat inside the app. You can see it on the left. It isn't perfect, but nobody leaves Monzo for a website chat. The team launched it in November 2026, after I left.\nA second chat inside Monzo is risky. People could ask their mortgage expert how to block their card. So I also designed guardrails, and we proposed limits to monitor before launch.\nThe full chat was paused. In autumn 2026, first-time buyers became the team's first goal. That was a business decision, and it's my second project.",
+  "ask": []
+ },
+ {
+  "title": "What changed, and what’s still to do",
+  "notes": "So, what came out of remortgaging, and what was mine.\nI led all the design. And three things beyond the screens came from me.\nThe deal-end question in onboarding, back in 2024: the share of people giving us their deal end went from 38 to 88 percent.\nReach, where the hypotheses and the experiments were mine. Referrals ended about 75 percent above target, as a team.\nAnd when we didn't hit our goals, I moved the team's work to the recommendation.\nWhat we didn't reach: the revenue goal, and the goal for accepted recommendations.\nOn the right is where each of the four asks stands today. Some of it is live. Some of it I designed, and the team is still taking it forward.\nSo for the newest pieces I can tell you what I'd measure, but not the result.\nThat's remortgaging. Now the second project.",
   "ask": [
    [
-    "Is the application live?",
-    "Yes. The first version went live at the end of September 2026, as a 50/50 test against the existing Habito journey. It's the same form, inside Monzo; pre-fill from Monzo comes in the next version. I designed both. The early read was encouraging, but the sample was small, so we needed more data before drawing a conclusion."
+    "How did you lead, as the only designer?",
+    "Through the work and through people. I ran the workshop that turned the vision into a plan, took my work to design crits, and ran a lunch and learn on the Compliance checker. And I mentored two people from Operations at Monzo, who are now part of the Product Design team."
    ]
   ]
  },
  {
-  "title": "What changed, and what’s still to do",
-  "notes": "So, what came out of it. Referrals ended about 75 percent above our goal, but a referral is only the first step. The number that matters here is accepted recommendations. They went up after the push on day zero, and a little more with the view-only recommendation.\nBack to the four things customers asked for. Most of it is live: estimated deals, pre-fill, the push, the application inside Monzo since the end of September, and since November the new tracker, the new recommendation, and Habito's chat inside the app as a first step.\nIn September 2026, 355 applications came from Monzo, a record. Completed mortgages come months later, and I can't attribute those applications to the new form. Most of what I designed for Habito launched late in 2026, so the results are only starting to arrive.",
+  "title": "Project 2: first-time buyers",
+  "notes": "The second project is first-time buyers.\nIt's the same team and the same product area, but a different problem. In remortgaging we were improving a journey for people who already had a mortgage. Here we were opening a new market, with a limit on how many people we could help.\nI was the only designer. I did the vision, the entry points and their sizing.\nI'll tell you the status up front. The first release is live in the app. I designed it at Monzo, and the team launched it in November 2026, after I left. So I don't have results.\nWhat I can show you is how we decided what to launch, what I explored, and what we left out.",
+  "ask": []
+ },
+ {
+  "title": "The vision: from saving to owning, in Monzo",
+  "notes": "The team always wanted to cover the whole mortgage journey: looking for a home, your first mortgage, remortgaging, and moving home. So while I worked on the more tactical remortgaging work, I explored this vision in parallel.\nIt isn't about selling a mortgage. It's about staying with people for the whole life of their home.\nYou see what you can afford, and keep everything in one buyer profile.\nYou talk to your adviser in a chat.\nWhen you buy, every step is tracked, from the conveyancing to the survey.\nAnd when you get the keys, your home story starts, until it's time to remortgage.\nIt's a direction, not a plan. The first release covers one step of it: finding the right mortgage.",
+  "ask": []
+ },
+ {
+  "title": "First-time buyers became the priority",
+  "notes": "In autumn 2026, first-time buyers became the team's first goal. Remortgaging wasn't hitting its goals, many Monzo customers are working towards buying their first home, and the business needed to show that buying Habito had been a good decision.\nThe research said the problem is bigger than a mortgage. In a 2024 survey, only 38 percent of people knew what to expect from the process. And in interviews, seven of eight people had talked to a broker before making an offer. So trust starts early.\nWe had a hard limit. The mortgage experts could take about 200 first-time buyers a month from Monzo. And a purchase takes months, so we couldn't wait for completed mortgages to learn.\nSo our hypothesis was: if we open the mortgage journey we'd already built to first-time buyers, we learn who comes in and how ready they are, before investing in a bigger proposition.\nWe designed for learning, not for volume.\nThat left one design question: how do we make it easy to find, without sending people who aren't ready to a mortgage expert?\nOn the right is the app today.",
   "ask": [
    [
-    "What would you measure next?",
-    "Accepted recommendations first. Then whether people understand what they accepted: wrong turns, questions to the mortgage expert, and how many come back after leaving."
+    "Why not wait until people have an offer accepted?",
+    "In a reference cohort from October 2025, people with an accepted offer went on to apply about 29 percent of the time, and people with no property yet about 9 percent. But the people without an accepted offer were more than half of those asking for advice, and the research showed that trust in a broker starts before the offer."
    ],
    [
-    "What would you do differently?",
-    "Research the decision earlier. We spent a long time improving the way in before learning that the real barrier was the decision itself."
-   ],
+    "Why reuse the remortgage journey?",
+    "To learn sooner with less to build. The tracker and the form already worked for a purchase, so the new design work went into how people find it and what we ask them first."
+   ]
+  ]
+ },
+ {
+  "title": "Four ways to open it. We chose readiness",
+  "notes": "We had three things pulling in different directions. The business needed demand. Customers needed useful help, wherever they were. And operations needed us to protect the mortgage experts' time.\nWe explored four ways to open it.\nSend everyone to the form. It's the fastest to launch, but it's effort for people who aren't ready, and more work for the experts.\nBlock people who aren't ready. It protects the experts' time, but we lose future customers.\nBuild a full first-time buyer product. It's the strongest proposition, but a big investment before we'd learned anything.\nOr a journey based on readiness: the right help at each stage, with more routing to design.\nWe chose readiness. Everyone can come in, and the first question is where you are in your home-buying journey.\nIf you're saving for a property, we tell you it's a little early to talk to a mortgage expert, and to come back when you're ready.\nIf you're looking, have found a property or have an offer accepted, you go ahead. You don't need an offer, because trust starts early.\nI also designed a screen for people who aren't ready, with tools to get ready, like Credit Tracker and Savings. That one isn't live.",
+  "ask": []
+ },
+ {
+  "title": "Entry points, in steps",
+  "notes": "The journey itself reuses what you've just seen: the tracker, and the form in sections. So the new design work went into how people find it.\nI sized each entry point myself before choosing. I connected Cursor, an AI coding tool, to our data repository and pulled the numbers. Then our data scientist checked my queries.\nMortgage and house searches were about 2,000 a week. Few people, but if you search for a first home, you want it.\nAbout 500,000 people a week open Do more. And the Grow tab has two to three million a week.\nThe first release is quiet: Search, Do more, and a card on the home screen that the team can switch on and off by volume. No pushes.\nThe mortgage experts couldn't help millions of customers at once, so we agreed to open it in phases. The louder entry points, like the Grow tab, come once the mortgage experts can keep up.\nOne idea I designed, and we postponed: Pots. About 52,000 customers had a savings Pot for a house with more than £5,000 in it, and about 460 of them buy a first home each month. They've already told us their goal.\nBut the entry point only works if you open the Pot, and the people who do that often are very engaged with Monzo. We wanted to learn from every type of customer first, so the general entry points went first.\nThere are no results yet. The first thing I'd look at is the mix of readiness, before volume. If most people are just starting, the next step is helping them get ready. If most are ready, we open the louder entry points.\nAnd next I'd test the value proposition. I designed six versions, and they haven't been tested yet.",
+  "ask": [
    [
-    "What did you do on first-time buyers?",
-    "The vision, and the design of the first release, which launched in November 2026."
+    "Why postpone Pots if the numbers were good?",
+    "About 52,000 customers had a house savings Pot with more than £5,000, and about 460 of them buy a first home each month. They've already told us their goal. But the entry point only works if people open the Pot, and the people who do that often are very engaged with Monzo. We wanted the first release to teach us about every type of customer, so the general doors came first."
    ]
   ]
  },
  {
   "title": "What I learned",
-  "notes": "Looking back, four things. One: look past the first number. Referrals beat the plan, but people dropped after the recommendation, so we focused on the recommendation. Two: say what it is. People thought we were a comparison site, and leading with the mortgage expert changed what they expected.\nThree: know the goal, and ship in steps. The vision didn't change, but we got there in pieces: the push, the view-only screen, then the new recommendation. And four: work with what your partner has. Habito had no design team, so I went through the journey as a customer, and we shipped first steps, like their chat inside our app.",
+  "notes": "Looking back at both projects, I take four things with me.\nOne: look past the first number. Referrals beat the plan, but people dropped after the recommendation. So we moved our work there.\nTwo: say what it is. People thought we were a comparison site. Leading with the mortgage expert changed what they expected.\nThree: know the goal, and ship in steps. We didn't reach the whole vision, but each release got us closer. And first-time buyers launched on top of what we'd already built.\nFour: work with what your partner has. Habito had no design team and no design files. So I applied for a mortgage through them myself, as a real customer, and mapped the whole journey.\nAnd one thing I'd do differently: bring people back sooner, with a notification at every step. Until the journey was inside Monzo, they had no reason to come back.",
   "ask": []
  },
  {
   "title": "What I’d bring to Airalo",
-  "notes": "And why Airalo. You asked for a project taken from early conception to a launched product, and that's what this was: research in 2025, a vision, and then shipping in small steps.\nFrom what I understand, Airalo is a mobile product people use in many countries, with partners whose systems you don't own. That's close to what I did: making a service split between Monzo, a broker and lenders feel like one, and telling people clearly what happens next.",
+  "notes": "And why I think this is relevant for Airalo.\nFrom what I understand, Airalo's experience depends on partners whose systems you don't own, in many countries. That's the kind of problem I've been working on.\nSo, three things I'd bring.\nOne: I find where a journey breaks, with data and by going through it myself, even when part of it sits with a partner.\nTwo: I set a direction with the team, and break it into steps we can ship and measure.\nAnd three: I make sure people always know who acts next, and what happens then. That mattered in a mortgage, and I'd expect it to matter for someone setting up an eSIM before a trip.",
   "ask": []
  },
  {
   "title": "Thank you. Where would you like to go deeper?",
-  "notes": "And that's the story. Thank you. I'm happy to go deeper into any part of it.",
-  "ask": [
-   [
-    "Why did you leave Monzo?",
-    "After more than five years at Monzo, and two on the same product, it was my moment to change. The business was putting its energy into opening new lines, which is a fair call. But it meant the plan for remortgaging would stay half-built for a long time, and it started to feel like a project I wouldn't see finished. So I decided to take what I'd learned to a new problem."
-   ]
-  ]
+  "notes": "And those are the two projects. Thank you.\nI'm happy to go deeper into any part of them. Or into Flex, if you'd like to see something different.",
+  "ask": []
  }
 ];
 let current=0;
