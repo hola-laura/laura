@@ -106,7 +106,7 @@ const slides=[
   "ask": [
    [
     "Was this built?",
-    "Yes. It went live in November 2026. I designed it while I was at Monzo, and the team built and launched it after I left, so it's too early for results. Before it, the push on day zero and the view-only version had shipped."
+    "I designed it before I left. The team has since taken it forward, so it's too early for results. Before it, the push and the view-only version had shipped."
    ],
    [
     "How will the team know it works?",
@@ -124,11 +124,11 @@ const slides=[
   "ask": [
    [
     "Is the application live?",
-    "Yes. The first version, a simple form, went live at the end of September 2026, as a 50/50 test. I designed it. In the first read, about 40 percent of the people who started it in Monzo finished it, against about 29 percent on the existing journey. It's an early signal, not a mature result."
+    "Yes. The first version, a simple form, went live at the end of September 2026, as a 50/50 test against the existing Habito journey. I designed it. The early read was encouraging, but the sample was small, so we needed more data before drawing a conclusion."
    ],
    [
     "Forty percent more than what?",
-    "It's a relative lift: about 40 percent finished the form in Monzo, against about 29 percent on the existing journey on Habito's website. So about 11 percentage points. The sample was still small, so I treat it as a directional signal."
+    "I wouldn't put a number on it yet. We compared the form in Monzo with the existing journey on Habito's website, but the sample was small, and I'd want to check that both numbers use the same starting point before calling it a lift."
    ]
   ]
  },
