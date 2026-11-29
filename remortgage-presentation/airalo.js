@@ -49,6 +49,10 @@ const slides=[
    [
     "Which experiment worked best?",
     "Rate alerts: a notification when mortgage rates change. In our May 2025 review they were linked to about 44 percent of recent referrals. It was an internal, approximate read, not proof that the alerts caused all of them."
+   ],
+   [
+    "If engineering was paused, how did this launch?",
+    "Not everyone left. A couple of engineers stayed with us during the pause, in case anything went wrong, so we could still launch indicative rates and rate alerts."
    ]
   ]
  },
