@@ -25,6 +25,16 @@ const slides=[
   "ask": []
  },
  {
+  "title": "I designed the onboarding to Habito",
+  "notes": "",
+  "ask": []
+ },
+ {
+  "title": "No design files at Habito, so I became the customer",
+  "notes": "",
+  "ask": []
+ },
+ {
   "title": "We shipped the simplest tracker first",
   "notes": "",
   "ask": []
