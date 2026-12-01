@@ -14,7 +14,7 @@
   var helperFor = {
     5: '5 minutes is about 560 steps: most of the way to your next stop.',
     8: '8 minutes is about 900 steps: enough to reach your next stop.',
-    15: '15 minutes is about 1,700 steps: past the Clock Tower and on.'
+    15: '15 minutes is about 1,700 steps: past the Clock Tower and up the lantern path, halfway to the Academy Gates.'
   };
 
   var state = { when: 'after lunch', time: '13:30', dur: 8, reminder: false, steps: 4820, minutes: 96, planned: false };
