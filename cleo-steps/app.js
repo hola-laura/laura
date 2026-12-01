@@ -34,7 +34,7 @@
         9: '9 minutes is about 1,000 steps: enough to reach the Academy Gates.',
         15: '15 minutes is about 1,700 steps: through the Academy Gates and across the courtyard.'
       },
-      art: 'assets/map.webp', artPos: '50% 2%', alt: 'The academy on its hill at night, windows glowing',
+      art: 'assets/gates.webp', artPos: '50% 50%', alt: 'Open iron gates at the top of the path, the academy glowing beyond',
       title: 'You reached the Academy Gates',
       story: 'The iron gates swung open before you touched them. Beyond, the great hall was glowing, and a voice from the bell tower called down: two more stops, and the hall is yours.',
       notif: 'The gates are lit tonight.'
