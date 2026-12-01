@@ -181,14 +181,21 @@ ul, ol { list-style: none; }
 /* ---------- Plan (sheet) ---------- */
 .plan {
   background: var(--cream);
-  padding: 58px 24px 0;
   transform: translateY(100%);
   border-radius: 28px 28px 0 0;
   box-shadow: 0 -20px 60px rgba(23, 20, 43, 0.18);
   z-index: 10;
 }
 .plan.is-active { transform: translateY(0); }
-.plan > :not(.blobs):not(.cta-dock) { position: relative; }
+/* Plan content scrolls on short screens; it starts below the status bar and ends above the button */
+.plan-scroll {
+  position: absolute; top: 50px; right: 0; bottom: 0; left: 0;
+  overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain;
+  padding: 8px 24px 130px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 18px);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 18px);
+}
+.plan-scroll::-webkit-scrollbar { display: none; }
 .plan-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
 .icon-btn { width: 34px; height: 34px; border-radius: 50%; background: rgba(23, 20, 43, 0.07); font-size: 14px; font-weight: 600; }
 .sentence {
@@ -370,3 +377,10 @@ ul, ol { list-style: none; }
 .phone[data-state="next"] .statusbar { color: #fff; }
 .phone[data-state="next"] .homebar { background: #fff; }
 .next .walker-dot { fill: var(--amber); }
+
+/* Short screens: a little tighter so more of the plan fits */
+@media (max-height: 760px) {
+  .sentence { font-size: 29px; }
+  .helper { margin: 10px 0 18px; }
+  .chips { margin-bottom: 18px; }
+}
