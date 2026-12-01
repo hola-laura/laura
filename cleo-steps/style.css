@@ -111,7 +111,7 @@ ul, ol { list-style: none; }
 .cta-dock {
   position: absolute; left: 0; right: 0; bottom: 0; z-index: 5;
   padding: 18px 24px 30px;
-  background: linear-gradient(to bottom, rgba(247, 242, 232, 0), rgba(247, 242, 232, 0.92) 40%);
+  background: linear-gradient(to bottom, rgba(247, 242, 232, 0), rgba(247, 242, 232, 0.85) 55%);
 }
 
 /* ---------- Today ---------- */
@@ -187,7 +187,7 @@ ul, ol { list-style: none; }
   z-index: 10;
 }
 .plan.is-active { transform: translateY(0); }
-.plan > :not(.blobs) { position: relative; }
+.plan > :not(.blobs):not(.cta-dock) { position: relative; }
 .plan-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
 .icon-btn { width: 34px; height: 34px; border-radius: 50%; background: rgba(23, 20, 43, 0.07); font-size: 14px; font-weight: 600; }
 .sentence {
