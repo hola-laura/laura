@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>A path of your own · Cleo take-home prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<aside class="aside" aria-label="About this prototype">
+  <p class="aside-kicker">Cleo · Product design take-home</p>
+  <h1 class="aside-title">A path of your own</h1>
+  <p class="aside-text">The moment after you glance at your step count: what it means for your health, one small plan, and a reward for doing it.</p>
+  <ol class="aside-steps">
+    <li>Tap <strong>Plan an 8-minute walk</strong></li>
+    <li>Pick a moment, turn the reminder on, save</li>
+    <li>Walk to the next stop</li>
+  </ol>
+  <button class="aside-replay" type="button" data-action="restart">Start again</button>
+  <p class="aside-note">Illustrative data. Illustrations are placeholders.<br>Laura Sampedro · December 2026</p>
+</aside>
+
+<main class="phone" id="app" aria-label="Steps prototype">
+  <div class="island" aria-hidden="true"></div>
+
+  <div class="statusbar" aria-hidden="true">
+    <span class="sb-time" data-time>9:41</span>
+    <svg width="74" height="13" viewBox="0 0 78 14"><g fill="currentColor"><rect x="0" y="9" width="3" height="5" rx="1"/><rect x="5" y="6" width="3" height="8" rx="1"/><rect x="10" y="3" width="3" height="11" rx="1"/><rect x="15" y="0" width="3" height="14" rx="1"/><path d="M33 3.5c3 0 5.6 1.1 7.6 3l-1.6 1.6A8.5 8.5 0 0 0 33 5.8a8.5 8.5 0 0 0-6 2.3l-1.6-1.6c2-1.9 4.6-3 7.6-3Zm0 4.4c1.7 0 3.2.6 4.3 1.7L33 13.9l-4.3-4.3a6 6 0 0 1 4.3-1.7Z"/><rect x="50.5" y="1.5" width="23" height="11" rx="3.5" fill="none" stroke="currentColor" stroke-opacity=".4"/><rect x="52.5" y="3.5" width="19" height="7" rx="2"/></g></svg>
+  </div>
+
+  <!-- TODAY -->
+  <section class="screen today is-active" data-screen="today" aria-label="Today">
+    <div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="today-scroll">
+      <a class="back" href="#" tabindex="-1">‹ Summary</a>
+      <h2 class="t-title">Steps</h2>
+      <p class="t-number"><span data-steps>4,820</span> <small>steps today</small></p>
+
+      <article class="glass week" aria-labelledby="week-label">
+        <p class="label" id="week-label">Last 7 days · Active minutes</p>
+        <p class="week-total"><span data-minutes>96</span> <small>of 150 min</small></p>
+        <div class="bars" role="img" aria-label="Active minutes, last 7 days: 96 of 150. Strongest days: Friday and Saturday." data-bars>
+          <span class="guide" aria-hidden="true"><em>daily share of 150</em></span>
+        </div>
+        <p class="insight">Friday and Saturday were your strongest days.</p>
+        <p class="gap" data-gap>Weekdays are where the gap is. About 8 minutes a day closes it: two songs’ worth of walking.</p>
+        <p class="health">150 minutes a week is linked to better sleep, mood and heart health.</p>
+        <ul class="benefits">
+          <li><svg viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>Sleep</li>
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M8 14.2c1 1.3 2.4 2 4 2s3-.7 4-2"/><circle cx="9" cy="9.8" r=".6"/><circle cx="15" cy="9.8" r=".6"/></svg>Mood</li>
+          <li><svg viewBox="0 0 24 24"><path d="M12 20.5s-8-4.6-8-10.6A4.4 4.4 0 0 1 12 7.3a4.4 4.4 0 0 1 8 2.6c0 6-8 10.6-8 10.6Z"/></svg>Heart</li>
+        </ul>
+        <p class="source">Source: WHO guidelines, 2020</p>
+      </article>
+
+      <article class="glass story" data-story>
+        <img src="assets/map-thumb.webp" alt="" width="52" height="52">
+        <div class="story-text">
+          <p class="story-title" data-story-title>Lantern Academy · 2 of 6</p>
+          <p class="story-sub" data-story-sub>Clock Tower, 8 min away</p>
+        </div>
+        <span class="toggle is-on" aria-hidden="true"><i></i></span>
+      </article>
+    </div>
+    <div class="cta-dock">
+      <button class="btn" type="button" data-action="open-plan" data-cta>Plan an 8-minute walk</button>
+    </div>
+  </section>
+
+  <!-- PLAN -->
+  <section class="screen plan" data-screen="plan" aria-label="Your plan" aria-hidden="true">
+    <div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+    <header class="plan-head">
+      <p class="label">Your plan for today</p>
+      <button class="icon-btn" type="button" data-action="close-plan" aria-label="Close">✕</button>
+    </header>
+    <p class="sentence" aria-live="polite">
+      I’ll walk for <span class="tok" data-tok="dur">8 minutes</span> <span class="tok" data-tok="when">after lunch</span> <span data-tok="verb">to reach</span> <span class="tok">the Clock Tower</span>.
+    </p>
+    <p class="helper" data-helper>8 minutes is about 900 steps: enough to reach your next stop.</p>
+    <p class="label">When</p>
+    <div class="chips" data-group="when">
+      <button type="button" class="chip is-sel" data-val="after lunch" data-time="13:30">After lunch</button>
+      <button type="button" class="chip" data-val="on my way home" data-time="18:10">On my way home</button>
+      <button type="button" class="chip" data-val="before dinner" data-time="19:30">Before dinner</button>
+    </div>
+    <p class="label">How long</p>
+    <div class="chips" data-group="dur">
+      <button type="button" class="chip" data-val="5">5 min</button>
+      <button type="button" class="chip is-sel" data-val="8">8 min · to the next stop</button>
+      <button type="button" class="chip" data-val="15">15 min</button>
+    </div>
+    <div class="reminder">
+      <div>
+        <p class="rem-title" data-rem-title>Remind me after lunch</p>
+        <p class="rem-sub" data-rem-sub>One nudge at 13:30. Nothing else.</p>
+      </div>
+      <button class="switch" type="button" role="switch" aria-checked="false" data-action="toggle-reminder" aria-label="Reminder"><i></i></button>
+    </div>
+    <div class="cta-dock">
+      <button class="btn" type="button" data-action="save-plan">Save my plan</button>
+    </div>
+  </section>
+
+  <!-- WALK -->
+  <section class="screen walk" data-screen="walk" aria-label="Walking" aria-hidden="true">
+    <svg class="map" viewBox="300 230 500 1082" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <image href="assets/map.webp" x="0" y="0" width="864" height="1536"/>
+      <path class="trail-done" d="M 560 1232 C 545 1170 470 1130 440 1075 S 440 1010 452 992"/>
+      <path class="trail-ghost" d="M 452 992 C 505 975 540 950 520 922 S 468 868 474 832 S 505 782 548 758 S 618 712 642 678 S 668 622 646 596 S 604 560 614 534"/>
+      <path class="trail" data-trail d="M 452 992 C 505 975 540 950 520 922 S 468 868 474 832 S 505 782 548 758 S 618 712 642 678 S 668 622 646 596 S 604 560 614 534"/>
+      <circle class="stop done" cx="560" cy="1232" r="9"/>
+      <circle class="stop done" cx="452" cy="992" r="9"/>
+      <g class="target" data-target><circle class="target-ring" cx="614" cy="534" r="22"/><circle class="stop next" cx="614" cy="534" r="11"/></g>
+      <g class="walker" data-walker><circle r="20" class="walker-halo"/><circle r="11" class="walker-dot"/></g>
+    </svg>
+    <div class="walk-top glass dark">
+      <span class="pulse" aria-hidden="true"></span>
+      <span data-walk-title>Walking to the Clock Tower</span>
+    </div>
+    <div class="walk-card glass">
+      <p class="label">Today</p>
+      <p class="walk-steps"><span data-walk-steps>4,820</span> <small>steps</small></p>
+      <div class="walk-progress"><i data-walk-bar></i></div>
+      <p class="walk-left" data-walk-left aria-live="polite">900 steps to go</p>
+    </div>
+  </section>
+
+  <!-- ARRIVE -->
+  <section class="screen arrive" data-screen="arrive" aria-label="You arrived" aria-hidden="true">
+    <div class="arrive-art"><img src="assets/tower.webp" alt="The Clock Tower at dusk, lanterns floating up" width="900" height="900"></div>
+    <div class="arrive-sheet glass">
+      <p class="label rust a-in">Stop 3 of 6 · Lantern Academy</p>
+      <h2 class="a-title a-in">You reached the Clock Tower</h2>
+      <p class="a-story a-in">The clock struck one as you arrived. Behind the little wooden door, a stair winds up to the bell, and someone has left a note: the academy gates open for those who keep walking.</p>
+      <ul class="a-chips a-in"><li>Plan done ✓</li><li>5,720 steps today</li><li>+8 active min</li></ul>
+      <button class="btn a-in" type="button" data-action="finish">Next stop: the Academy Gates</button>
+    </div>
+  </section>
+
+  <!-- notification -->
+  <button class="notif" type="button" data-action="start-walk" aria-hidden="true" tabindex="-1">
+    <span class="notif-icon" aria-hidden="true">✦</span>
+    <span class="notif-body">
+      <span class="notif-app">CLEO · STEPS <em>now</em></span>
+      <strong>The Clock Tower is 8 minutes away</strong>
+      <span>Your after-lunch walk. The lanterns are already lit.</span>
+    </span>
+  </button>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+  <div class="homebar" aria-hidden="true"></div>
+</main>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>
