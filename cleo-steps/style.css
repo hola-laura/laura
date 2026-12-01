@@ -115,10 +115,13 @@ ul, ol { list-style: none; }
 }
 
 /* ---------- Today ---------- */
+/* The scroll area starts below the status bar, so content never slides under the time or the island */
 .today-scroll {
-  position: absolute; inset: 0;
-  overflow-y: auto; scrollbar-width: none;
-  padding: 58px 24px 120px;
+  position: absolute; top: 50px; right: 0; bottom: 0; left: 0;
+  overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain;
+  padding: 8px 24px 120px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22px);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 22px);
 }
 .today-scroll::-webkit-scrollbar { display: none; }
 .back { color: var(--violet); font-weight: 600; font-size: 15px; text-decoration: none; }
