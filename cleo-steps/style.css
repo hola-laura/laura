@@ -30,6 +30,7 @@ ul, ol { list-style: none; }
   width: 100%;
   height: 100dvh;
   overflow: hidden;
+  overflow: clip; /* never let the frame itself scroll */
   background: var(--cream);
   isolation: isolate;
 }
@@ -348,3 +349,24 @@ ul, ol { list-style: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0.01ms !important; transition-delay: 0s !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
 }
+
+/* ---------- Next stop ---------- */
+.next { background: #1d1a33; z-index: 22; }
+.next .map { transform: scale(1.08); transition: transform 2.2s var(--ease); }
+.next.is-active .map { transform: scale(1); }
+.next.is-active .walk-top { opacity: 1; transform: translate(-50%, 0); }
+.trail-preview { fill: none; stroke: #fff; stroke-width: 6; stroke-linecap: round; stroke-dasharray: 0.1 14; filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.8)); }
+.next-card {
+  position: absolute; left: 16px; right: 16px; bottom: 26px; padding: 20px;
+  border-radius: 28px; background: rgba(247, 242, 232, 0.78);
+  display: grid; gap: 10px;
+  opacity: 0; transform: translateY(30px);
+  transition: opacity 0.6s var(--ease) 0.5s, transform 0.9s var(--ease) 0.5s;
+}
+.next.is-active .next-card { opacity: 1; transform: none; }
+.n-title { font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 1.1; }
+.n-sub { font-size: 15px; line-height: 1.45; color: var(--ink); margin-bottom: 6px; }
+.btn.soft { background: rgba(23, 20, 43, 0.08); color: var(--ink); }
+.phone[data-state="next"] .statusbar { color: #fff; }
+.phone[data-state="next"] .homebar { background: #fff; }
+.next .walker-dot { fill: var(--amber); }

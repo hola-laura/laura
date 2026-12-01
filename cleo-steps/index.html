@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -80,7 +80,7 @@
       <button class="icon-btn" type="button" data-action="close-plan" aria-label="Close">✕</button>
     </header>
     <p class="sentence" aria-live="polite">
-      I’ll walk for <span class="tok" data-tok="dur">8 minutes</span> <span class="tok" data-tok="when">after lunch</span> <span data-tok="verb">to reach</span> <span class="tok">the Clock Tower</span>.
+      I’ll walk for <span class="tok" data-tok="dur">8 minutes</span> <span class="tok" data-tok="when">after lunch</span> <span data-tok="verb">to reach</span> <span class="tok" data-tok="dest">the Clock Tower</span>.
     </p>
     <p class="helper" data-helper>8 minutes is about 900 steps: enough to reach your next stop.</p>
     <p class="label">When</p>
@@ -90,11 +90,7 @@
       <button type="button" class="chip" data-val="before dinner" data-time="19:30">Before dinner</button>
     </div>
     <p class="label">How long</p>
-    <div class="chips" data-group="dur">
-      <button type="button" class="chip" data-val="5">5 min</button>
-      <button type="button" class="chip is-sel" data-val="8">8 min · to the next stop</button>
-      <button type="button" class="chip" data-val="15">15 min</button>
-    </div>
+    <div class="chips" data-group="dur" data-dur-chips></div>
     <div class="reminder">
       <div>
         <p class="rem-title" data-rem-title>Remind me after lunch</p>
@@ -109,14 +105,12 @@
 
   <!-- WALK -->
   <section class="screen walk" data-screen="walk" aria-label="Walking" aria-hidden="true">
-    <svg class="map" viewBox="300 230 500 1082" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <svg class="map" data-map viewBox="300 230 500 1082" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <image href="assets/map.webp" x="0" y="0" width="864" height="1536"/>
-      <path class="trail-done" d="M 560 1232 C 545 1170 470 1130 440 1075 S 440 1010 452 992"/>
-      <path class="trail-ghost" d="M 452 992 C 505 975 540 950 520 922 S 468 868 474 832 S 505 782 548 758 S 618 712 642 678 S 668 622 646 596 S 604 560 614 534"/>
-      <path class="trail" data-trail d="M 452 992 C 505 975 540 950 520 922 S 468 868 474 832 S 505 782 548 758 S 618 712 642 678 S 668 622 646 596 S 604 560 614 534"/>
-      <circle class="stop done" cx="560" cy="1232" r="9"/>
-      <circle class="stop done" cx="452" cy="992" r="9"/>
-      <g class="target" data-target><circle class="target-ring" cx="614" cy="534" r="22"/><circle class="stop next" cx="614" cy="534" r="11"/></g>
+      <g data-done></g>
+      <path class="trail-ghost" data-ghost d=""/>
+      <path class="trail" data-trail d=""/>
+      <g class="target" data-target><circle class="target-ring" r="22"/><circle class="stop next" r="11"/></g>
       <g class="walker" data-walker><circle r="20" class="walker-halo"/><circle r="11" class="walker-dot"/></g>
     </svg>
     <div class="walk-top glass dark">
@@ -133,13 +127,33 @@
 
   <!-- ARRIVE -->
   <section class="screen arrive" data-screen="arrive" aria-label="You arrived" aria-hidden="true">
-    <div class="arrive-art"><img src="assets/tower.webp" alt="The Clock Tower at dusk, lanterns floating up" width="900" height="900"></div>
+    <div class="arrive-art"><img data-a-img src="assets/tower.webp" alt="" width="900" height="900"></div>
     <div class="arrive-sheet glass">
-      <p class="label rust a-in">Stop 3 of 6 · Lantern Academy</p>
-      <h2 class="a-title a-in">You reached the Clock Tower</h2>
-      <p class="a-story a-in">The clock struck one as you arrived. Behind the little wooden door, a stair winds up to the bell, and someone has left a note: the academy gates open for those who keep walking.</p>
+      <p class="label rust a-in" data-a-label>Stop 3 of 6 · Lantern Academy</p>
+      <h2 class="a-title a-in" data-a-title>You reached the Clock Tower</h2>
+      <p class="a-story a-in" data-a-story>The clock struck one as you arrived. Behind the little wooden door, a stair winds up to the bell, and someone has left a note: the academy gates open for those who keep walking.</p>
       <ul class="a-chips a-in"><li>Plan done ✓</li><li>5,720 steps today</li><li>+8 active min</li></ul>
-      <button class="btn a-in" type="button" data-action="finish">Next stop: the Academy Gates</button>
+      <button class="btn a-in" type="button" data-action="finish" data-a-btn>Next stop: the Academy Gates</button>
+    </div>
+  </section>
+
+  <!-- NEXT STOP -->
+  <section class="screen next" data-screen="next" aria-label="Next stop" aria-hidden="true">
+    <svg class="map" data-nmap viewBox="300 40 500 1082" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <image href="assets/map.webp" x="0" y="0" width="864" height="1536"/>
+      <g data-ndone></g>
+      <path class="trail-ghost" data-nghost d=""/>
+      <path class="trail-preview" data-npreview d=""/>
+      <g class="target"><circle class="target-ring" data-nring r="22"/><circle class="stop next" data-nstop r="11"/></g>
+      <g class="walker"><circle r="20" class="walker-halo" data-nhalo/><circle r="11" class="walker-dot" data-nyou/></g>
+    </svg>
+    <div class="walk-top glass dark"><span data-n-top>Lantern Academy · 3 of 6 done</span></div>
+    <div class="next-card glass">
+      <p class="label" data-n-label>Next stop · 4 of 6</p>
+      <h2 class="n-title" data-n-title>The Academy Gates</h2>
+      <p class="n-sub" data-n-sub>About 1,000 steps from the Clock Tower: 9 minutes of walking.</p>
+      <button class="btn" type="button" data-action="open-plan" data-n-cta>Plan a 9-minute walk</button>
+      <button class="btn soft" type="button" data-action="to-today">Back to today</button>
     </div>
   </section>
 
@@ -157,6 +171,6 @@
   <div class="homebar" aria-hidden="true"></div>
 </main>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
