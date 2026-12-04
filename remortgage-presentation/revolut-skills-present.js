@@ -1,6 +1,6 @@
 const slides=[
  {
-  "title": "Three decisions, in depth",
+  "title": "From a recommendation to a mortgage, inside Monzo",
   "tags": [],
   "notes": "",
   "ask": []
@@ -48,31 +48,19 @@ const slides=[
   "ask": []
  },
  {
-  "title": "Move the application into Monzo, pre-filled",
+  "title": "Where I pushed against the usual pattern",
   "tags": [],
   "notes": "",
   "ask": []
  },
  {
-  "title": "A long form has more ways to go wrong",
+  "title": "What if designers could check their screens against the rules before Compliance?",
   "tags": [],
   "notes": "",
   "ask": []
  },
  {
-  "title": "What went into Monzo’s design system",
-  "tags": [],
-  "notes": "",
-  "ask": []
- },
- {
-  "title": "Four ways to open it. We chose readiness",
-  "tags": [],
-  "notes": "",
-  "ask": []
- },
- {
-  "title": "Entry points, in steps",
+  "title": "The results I can stand behind",
   "tags": [],
   "notes": "",
   "ask": []
