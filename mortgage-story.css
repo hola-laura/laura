@@ -42,7 +42,7 @@
 
 /* The vision */
 .ms-vision{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center;margin-top:24px;padding:56px 64px 0;border-radius:var(--fx-radius);background:var(--ms-lav);overflow:hidden}
-.ms-vision-phones{display:flex;justify-content:center;align-items:flex-start;gap:22px;margin-bottom:-120px}
+.ms-vision-phones{display:flex;justify-content:center;align-items:flex-start;gap:22px;margin-bottom:-70px}
 .ms-vision-phones .fv-zoom{width:min(232px,46%)}
 .ms-vision-phones .fv-zoom:nth-child(2){margin-top:56px}
 .ms-vision-copy{padding-bottom:56px}
@@ -158,7 +158,7 @@
 @media (max-width:1000px){
   .ms-model,.ms-vision,.ms-checker{grid-template-columns:1fr;gap:36px}
   .ms-vision{padding:48px 40px 0}
-  .ms-vision-phones{order:2;margin-bottom:-90px}
+  .ms-vision-phones{order:2;margin-bottom:-70px}
   .ms-vision-copy{padding-bottom:0}
   .ms-found-grid{grid-template-columns:1fr}
   .ms-shift{grid-template-columns:1fr 1fr}

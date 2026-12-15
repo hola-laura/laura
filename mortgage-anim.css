@@ -1,6 +1,6 @@
 /* mortgage-anim.css — Monzo's own animated illustrations (light mode) inside the remortgaging screens. */
 .ms-screen{position:relative;display:block}
-.ms-screen>img{display:block;width:100%;height:auto;border-radius:12.5%/5.8%}
+.ms-screen>img{display:block;width:100%;height:auto;aspect-ratio:auto;border-radius:12.5%/5.8%}
 .ms-screen>.ms-anim{position:absolute;height:auto!important;aspect-ratio:598/471!important;border-radius:0}
 
 .ob-frame .ob-art img.is-anim{width:auto;max-width:100%;height:auto}
