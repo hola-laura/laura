@@ -208,6 +208,8 @@
 .mortgage-case .ms-insight{max-width:30ch;font-size:clamp(26px,3vw,40px);line-height:1.22}
 .ms-turn-text{margin:48px 0 0;max-width:62ch;font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:#fff;text-wrap:pretty}
 .ms-turn-text+.ms-funnel{margin-top:48px}
+.ms-turn-text.is-after{margin-bottom:40px}
+.ms-found .ms-notes{margin-top:56px}
 .ms-result span{max-width:none}
 .ms-wall figcaption p{margin:0;color:#fff}
 .ms-wall figcaption ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:14px}
