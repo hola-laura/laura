@@ -267,7 +267,7 @@ const slides=[
    ],
    [
     "Status",
-    "View-only live June 2026. New version designed before I left"
+    "View-only live June 2026. New version live since Nov 2026, designed before I left"
    ]
   ],
   "notes": "The recommendation in the app was a project of its own. It was built in parallel with everything else, and it needed new APIs and new connections with Habito.\n## The goal, from research\nOne question: do I trust this recommendation enough to go ahead? I turned it into six needs. Understand it. Feel it's for me. See alternatives. See the trade-offs. See the real cost. Know what to do next.\n## Round 1 · view-only, June 2026\nEngineering set its scope: Monzo could show the data Habito already sent us. The advice, and accepting it, stayed with Habito. Habito recommends one deal, but research showed people wanted to understand the alternatives, so we showed the other deals as secondary options, under the main recommendation. It was a step forward, and still short of our goal: from about 400 to 1,000 accepted recommendations a month. I scored the screen against the six needs. People could see the deal, but they couldn't really decide.\n## Explorations · never shipped\nIn the summer, a low-fidelity version with the total cost first, and staying with your lender against switching, in pounds. In September, a hub with tools, which went to a design crit. We tried the mortgage expert's reasons as a voice note, and parked it as too complex.\n## The new recommendation · October\nTwo decisions. The total cost is the real cost of the deal, but in testing that big number scared people away. Monzo had seen the same in 2019, in a remortgage test with the broker Mojo. The monthly payment went back on top.\nAnd Habito wasn't comfortable showing several deals with the same weight. They had analysed hundreds of deals for you, and the others weren't equal. We agreed on one recommendation on top, with all its numbers and a note from the mortgage expert, and the alternatives one step away, in 'Deals we ruled out'.\n## Why it took time\nTech constraints, giving Habito time to improve how they explained the recommendation, and agreeing with Compliance what had to be on screen and what could go in the documents sent by email.",
@@ -287,10 +287,10 @@ const slides=[
    ],
    [
     "Status",
-    "Designed before I left. The team has since taken it forward"
+    "Live since Nov 2026. Designed before I left, built by the team after"
    ]
   ],
-  "notes": "The prototype on the slide is interactive.\n## The flow\n- The recommended deal first, with what you'd pay each month.\n- Details in sheets that open over the screen: the rate, the fees, the APRC. You read one and you're back where you were.\n- 'Why this is your best deal': the mortgage expert's reasons.\n- 'How this deal was calculated': the cost over the whole deal, and the deals we ruled out.\n- Accept, reject, or chat with your mortgage expert, which opens Habito's chat. The last screen says what happens next.\n## Craft\nI defined how the sheets open and close, so you never lose your place. The new recommendation and the new tracker brought new components into Monzo's design system, through the design system team's own process.\n## Result\nOnce it's with customers, the data will show if more people accept. To know if they understood it, I'd ask people to explain in their own words why that deal was chosen, and what it means for them.",
+  "notes": "The prototype on the slide is interactive.\n## The flow\n- The recommended deal first, with what you'd pay each month.\n- Details in sheets that open over the screen: the rate, the fees, the APRC. You read one and you're back where you were.\n- 'Why this is your best deal': the mortgage expert's reasons.\n- 'How this deal was calculated': the cost over the whole deal, and the deals we ruled out.\n- Accept, reject, or chat with your mortgage expert, which opens Habito's chat. The last screen says what happens next.\n## Craft\nI defined how the sheets open and close, so you never lose your place. The new recommendation and the new tracker brought new components into Monzo's design system, through the design system team's own process.\n## Result\nIt's too early for results. The data will show if more people accept. To know if they understood it, I'd ask people to explain in their own words why that deal was chosen, and what it means for them.",
   "ask": []
  },
  {
@@ -302,7 +302,7 @@ const slides=[
    ],
    [
     "Status",
-    "Designed before I left. The team has started testing it with customers"
+    "Live since Nov 2026. Designed before I left"
    ]
   ],
   "notes": "## The problem\nThe first tracker listed the broker's steps. It didn't say who had to act next.\n## What I designed\n- One card for around ten stages. It changes during the journey, so there's always one next step.\n- Orange when it's your turn. Green when Habito or the lender is working on it.\n- A notification at every step. Tap the bell to turn them off.\n- A new way in. If you're remortgaging, the tracker is the first thing you see, and you can still go back to your Homeownership dashboard.\n## How\nI worked with Habito to understand the steps they track and make them clear for our customers. Our engineers and Habito's built the bridges between the two systems. I defined the interactions and the motion: how the card moves forward at each step, and how things open. The animated illustrations were my idea, and our team's animator made them.\n## Beyond my team\nA designer from the pensions team was exploring a tracker too. I worked with them on a shared pattern for both products.\n## Result\nPeople I worked with tell me the early signals are very positive. It's too soon for results.",
@@ -372,7 +372,7 @@ const slides=[
  {
   "title": "What changed, and what’s still to do",
   "tags": [],
-  "notes": "## What was mine\nI led all the design: the vision, the onboarding, the form, the recommendation, the tracker, the pushes and the chat. Three things beyond the screens also came from me:\n- The deal-end question: from 38 to 88 percent.\n- Reach: the hypotheses and the design of the experiments. Referrals were about 75 percent above target, a team outcome.\n- When we didn't hit our goals, I moved the team's work to the recommendation.\n## What we didn't reach\nThe £990,000 revenue goal, and the goal for accepted recommendations.\n## Early signals\nThe form's first read was encouraging, with a small sample. Accepted recommendations went up after the push, in an early read.\n## Still to measure\nI designed the new recommendation and the new tracker before I left. The team has taken them forward, and the tracker is being tested with customers. Habito's chat went live in the app in November 2026. The slide shows the metric I'd watch for each one.",
+  "notes": "## What was mine\nI led all the design: the vision, the onboarding, the form, the recommendation, the tracker, the pushes and the chat. Three things beyond the screens also came from me:\n- The deal-end question: from 38 to 88 percent.\n- Reach: the hypotheses and the design of the experiments. Referrals were about 75 percent above target, a team outcome.\n- When we didn't hit our goals, I moved the team's work to the recommendation.\n## What we didn't reach\nThe £990,000 revenue goal, and the goal for accepted recommendations.\n## Early signals\nThe form's first read was encouraging, with a small sample. Accepted recommendations went up after the push, in an early read.\n## Still to measure\nI designed the new recommendation and the new tracker before I left. Both have been live since November 2026, and so has Habito's chat in the app. It's too early for results. The slide shows the metric I'd watch for each one.",
   "ask": [
    [
     "How did you lead, as the only designer?",

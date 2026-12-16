@@ -61,7 +61,7 @@ const slides=[
  },
  {
   "title": "The recommendation, inside Monzo",
-  "notes": "So this is the new recommendation. I'll tap through it.\nFirst, you see the recommended deal and what you'd pay each month.\n'Why this is your best deal' gives you the mortgage expert's reasons.\n'How this deal was calculated' shows the real cost over the whole deal. And one step away, you can see the deals we ruled out.\nThen you can accept, reject, or chat with your mortgage expert.\nI designed this before I left. The team has since taken it forward.\nOnce it's with customers, the data will show if more people accept. To know if they understood it, I'd ask people to explain in their own words why that deal was chosen.",
+  "notes": "So this is the new recommendation. I'll tap through it.\nFirst, you see the recommended deal and what you'd pay each month.\n'Why this is your best deal' gives you the mortgage expert's reasons.\n'How this deal was calculated' shows the real cost over the whole deal. And one step away, you can see the deals we ruled out.\nThen you can accept, reject, or chat with your mortgage expert.\nI designed this before I left, and the team built it after. It's been live since November 2026.\nIt's too early for results. The data will show if more people accept. To know if they understood it, I'd ask people to explain in their own words why that deal was chosen.",
   "ask": []
  },
  {
@@ -71,7 +71,7 @@ const slides=[
  },
  {
   "title": "The tracker shows who has to act next",
-  "notes": "This is the new progress tracker. It fixes what the first one got wrong.\nA remortgage has around ten stages, and the next step can be yours, the mortgage expert's or the lender's. I worked with Habito to understand the steps they track, and to make them clear for our customers.\nIt's one card that changes during the journey. It's orange when it's your turn, and green when someone else is working on it.\nIf you're remortgaging, the tracker is now your first entry point in Homeownership. And every time you move to a new step, you get a notification.\nIn one of our crits, a designer from the pensions team said they were exploring a tracker too. So we shaped a shared pattern that works for both products.\nI designed this version before I left, and the team has started testing it with customers. It's too soon to have results.",
+  "notes": "This is the new progress tracker. It fixes what the first one got wrong.\nA remortgage has around ten stages, and the next step can be yours, the mortgage expert's or the lender's. I worked with Habito to understand the steps they track, and to make them clear for our customers.\nIt's one card that changes during the journey. It's orange when it's your turn, and green when someone else is working on it.\nIf you're remortgaging, the tracker is now your first entry point in Homeownership. And every time you move to a new step, you get a notification.\nIn one of our crits, a designer from the pensions team said they were exploring a tracker too. So we shaped a shared pattern that works for both products.\nI designed this version before I left, and customers have had it since November 2026. It's too soon to have results.",
   "ask": []
  },
  {
