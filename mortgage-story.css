@@ -209,7 +209,6 @@
 .ms-turn-text{margin:48px 0 0;max-width:62ch;font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:#fff;text-wrap:pretty}
 .ms-turn-text+.ms-funnel{margin-top:48px}
 .ms-turn-text.is-after{margin-bottom:40px}
-.ms-found .ms-notes{margin-top:56px}
 .ms-result span{max-width:none}
 .ms-wall figcaption p{margin:0;color:#fff}
 .ms-wall figcaption ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:14px}
@@ -253,7 +252,7 @@
 .ms-pair:last-child{margin-bottom:0}
 
 /* 10 · What changed, 11 · What I'd do differently */
-.ms-cards{list-style:none;margin-left:0;margin-right:0;margin-bottom:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ms-cards{list-style:none;margin-left:0;margin-right:0;margin-bottom:0;padding:0;display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:16px}
 .ms-cards li{padding:28px 26px 30px;border-radius:22px;background:#fff;border:1px solid var(--fx-line)}
 .ms-cards h3{margin:0;font:400 clamp(21px,1.9vw,26px)/1.2 var(--font-heading);font-size-adjust:.47;color:var(--fx-ink)}
 .ms-cards p{margin:14px 0 0;font-size:16px;line-height:1.55;color:var(--fx-muted)}
