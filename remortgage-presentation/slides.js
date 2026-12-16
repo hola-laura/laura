@@ -268,11 +268,11 @@ const slides=[
  },
  {
   "title": "The recommendation, inside Monzo",
-  "notes": "So this is the new recommendation. I'll tap through it.\nFirst, you see the recommended deal and what you'd pay each month. 'Why this is your best deal' gives you the mortgage expert's reasons.\n'How this deal was calculated' shows the real cost over the whole deal, so you see more than the monthly payment. And one step away, you can see the deals we ruled out.\nBefore you commit you can see every detail, and you can accept, reject, or chat with your mortgage expert, which opens Habito's chat. And the last screen tells you what happens next.\nI designed this before I left. The team has since taken it forward, and this is the experience we were working towards.\nOnce it's with customers, the data will show if more people accept. To know if they understood it, I'd ask people to explain in their own words why that deal was chosen, and what it means for them.",
+  "notes": "So this is the new recommendation. I'll tap through it.\nFirst, you see the recommended deal and what you'd pay each month. 'Why this is your best deal' gives you the mortgage expert's reasons.\n'How this deal was calculated' shows the real cost over the whole deal, so you see more than the monthly payment. And one step away, you can see the deals we ruled out.\nBefore you commit you can see every detail, and you can accept, reject, or chat with your mortgage expert, which opens Habito's chat. And the last screen tells you what happens next.\nI designed this before I left, and the team built it after. It's been live since November 2026, and this is the experience we were working towards.\nIt's too early for results. The data will show if more people accept. To know if they understood it, I'd ask people to explain in their own words why that deal was chosen, and what it means for them.",
   "ask": [
    [
     "Was this built?",
-    "I designed it before I left. The team has since taken it forward, so it's too early for results. Before it, the push and the view-only version had shipped."
+    "Yes. I designed it before I left, and the team built it after. It's been live since November 2026, so it's too early for results. Before it, the push and the view-only version had shipped."
    ],
    [
     "How will the team know it works?",
@@ -286,11 +286,11 @@ const slides=[
  },
  {
   "title": "The tracker shows who has to act next",
-  "notes": "Now, the progress tracker. It answers 'show me my progress' better than the previous version.\nA remortgage has around ten stages, and the next step can be yours, the mortgage expert's or the lender's. To design it I worked with Habito, to understand the steps they track and make them clear for our customers.\nAnd then our engineers worked with Habito's engineers to build the bridges between the two systems.\nI designed one card that changes during the journey. It's orange when it's your turn, and green when someone else is working on it.\nIn one of our crits, a designer from the pensions team said they were exploring a progress tracker too. I worked with them to shape a shared pattern that could work for both products.\nWe also redesigned how people get to the tracker. Before, you went to Homeownership in Monzo, and from there to the tracker. Now, if you're remortgaging, the tracker is your first entry point, because that's your main focus. And from there you can still go back to your Homeownership dashboard.\nWe also added the bell. Every time you move to a new step, you get a notification, so you always know which step you're in. And if you don't want them, you can turn them off by tapping the bell.\nAnd this is also where the chat with your mortgage expert lives, which comes next. The earlier tracker went live with the Habito onboarding. I designed this version before I left, and the team has started testing it with customers.\nPeople I worked with tell me the early signals are very positive, but it's too soon to have results.",
+  "notes": "Now, the progress tracker. It answers 'show me my progress' better than the previous version.\nA remortgage has around ten stages, and the next step can be yours, the mortgage expert's or the lender's. To design it I worked with Habito, to understand the steps they track and make them clear for our customers.\nAnd then our engineers worked with Habito's engineers to build the bridges between the two systems.\nI designed one card that changes during the journey. It's orange when it's your turn, and green when someone else is working on it.\nIn one of our crits, a designer from the pensions team said they were exploring a progress tracker too. I worked with them to shape a shared pattern that could work for both products.\nWe also redesigned how people get to the tracker. Before, you went to Homeownership in Monzo, and from there to the tracker. Now, if you're remortgaging, the tracker is your first entry point, because that's your main focus. And from there you can still go back to your Homeownership dashboard.\nWe also added the bell. Every time you move to a new step, you get a notification, so you always know which step you're in. And if you don't want them, you can turn them off by tapping the bell.\nAnd this is also where the chat with your mortgage expert lives, which comes next. The earlier tracker went live with the Habito onboarding. I designed this version before I left, and customers have had it since November 2026.\nPeople I worked with tell me the early signals are very positive, but it's too soon to have results.",
   "ask": [
    [
     "Is this live?",
-    "The earlier tracker went live with the Habito onboarding. I designed this version before I left, and the team has started testing it with customers. There are no mature results yet."
+    "The earlier tracker went live with the Habito onboarding. I designed this version before I left, and customers have had it since November 2026. There are no mature results yet."
    ],
    [
     "Why one card instead of a full timeline?",
@@ -318,7 +318,7 @@ const slides=[
   "ask": [
    [
     "Is this live?",
-    "Not all of it. Habito's chat inside the app has been live since November 2026. I designed the new recommendation and the new tracker before I left, and the team has taken them forward. The rest is designed, and February 2027 is a target, not a commitment."
+    "Not all of it. Habito's chat inside the app, the new recommendation and the new tracker have been live since November 2026. I designed all three, and they launched after I left. The rest is designed, and February 2027 is a target, not a commitment."
    ],
    [
     "Is that a real conversation in the chat?",
